@@ -1,16 +1,36 @@
-## Hi there 👋
+## Seungmi Hong (홍승미)
 
-<!--
-**seungmihong/seungmihong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Undergraduate in Software Engineering at Ajou University.
 
-Here are some ideas to get you started:
+I am interested in robotics, reinforcement learning, and autonomous systems, particularly in connecting AI algorithms with real-world robotic applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected Projects
+
+- **Highway RL Challenge** · 2026
+  - Reinforcement learning for highway merging and roundabout navigation.
+- **ATOM Robot System** · 2026
+  - Web-based robot monitoring, communication, and AI integration.
+- **TurtleBot3 AutoRace** · 2025–2026
+  - Autonomous driving for the International Robot Contest (IRC).
+- **AI-Edge Autonomous Driving Challenge** · 2026
+  - Autonomous driving in simulation and real-world environments.
+- **Google × Ajou AI Convergence Capstone Design** · 2026
+  - Web development and system integration.
+- **IROC AI Mission Racing** · 2023
+  - AI mission racing at the International Robot Olympiad.
+
+### Technical Interests
+
+- Robot Learning & Reinforcement Learning
+- ROS2 & Autonomous Navigation
+- Computer Vision
+- AI and Robotic System Integration
+
+### Leadership & Activities
+
+- President of SWeat · 2026
+- ROS2 Advanced Study Organizer · 2026
+- TurtleBot3 AutoRace Study Organizer · 2025
+- Manipulator Development Study Organizer · 2025
+- ROS2 Basic Study Teaching Assistant · 2025
+- TurtleBot3 SLAM & Navigation Seminar Organizer · 2024
