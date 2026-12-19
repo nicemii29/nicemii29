@@ -1,8 +1,6 @@
 ## Seungmi Hong (홍승미)
 
-Undergraduate in Software Engineering at Ajou University.
-
-I am interested in robotics, reinforcement learning, and autonomous systems, particularly in connecting AI algorithms with real-world robotic applications.
+Software Engineering undergraduate at Ajou University. Interested in robotics, reinforcement learning and autonomous systems.
 
 ### Selected Projects
 
@@ -21,7 +19,7 @@ I am interested in robotics, reinforcement learning, and autonomous systems, par
 - **AI-Edge Autonomous Driving Challenge** · 2026
   - Autonomous driving in simulation and real-world environments.
 - **[Google × Ajou AI Convergence Capstone Design](https://github.com/seungmihong/ELEJarvis)** · 2026
-  - Web development and system integration.
+  - Indoor multi-floor delivery robot: web interface, WebSocket communication, ROS2 backend integration and hardware testing.
 - **IROC AI Mission Racing** · 2023
   - AI mission racing at the International Robot Olympiad.
 
