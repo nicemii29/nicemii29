@@ -11,8 +11,12 @@ I am interested in robotics, reinforcement learning, and autonomous systems, par
   Reinforcement learning for highway merging using a custom Numba simulator, full-action Double DQN, rollout policy iteration, and search expert iteration. Ranked 1st in merge-v0 with a mean return of 14.959, with zero collisions across 500 held-out evaluation seeds. The team placed 1st overall.
 - **ATOM Robot System** · 2026
   - Web-based robot monitoring, communication, and AI integration.
-- **TurtleBot3 AutoRace** · 2025–2026
-  - Autonomous driving for the International Robot Contest (IRC).
+- **[TurtleBot3 AutoRace](https://github.com/seungmihong/turtlebot3-autorace)** · 2025–2026
+
+  ROS2-based autonomous driving for TurtleBot3,
+  integrating camera calibration, lane following,
+  LiDAR-based obstacle avoidance, automated mission
+  sequencing, and Nav2-based tunnel navigation.
 - **AI-Edge Autonomous Driving Challenge** · 2026
   - Autonomous driving in simulation and real-world environments.
 - **Google × Ajou AI Convergence Capstone Design** · 2026
