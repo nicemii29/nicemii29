@@ -9,7 +9,7 @@ I am interested in robotics, reinforcement learning, and autonomous systems, par
 - [**Highway RL Challenge**](https://github.com/seungmihong/highway-rl-challenge) · 2026
 
   Reinforcement learning for highway merging using a custom Numba simulator, full-action Double DQN, rollout policy iteration, and search expert iteration. Ranked 1st in merge-v0 with a mean return of 14.959, with zero collisions across 500 held-out evaluation seeds. The team placed 1st overall.
-- **[Paran Semester — Physical AI Robotics](https://github.com/seungmihong/atom-robot-dashboard)** · 2026 (Fall)
+- **[Paran Semester — Physical AI Robotics](https://github.com/seungmihong/paran-semester-physical-ai)** · 2026 (Fall)
 
   Ajou University's student-designed semester project with Team ATOM. Developed the web operations interface and supported communication and AI-result integration for a Swerve AMR, semi-humanoid manipulator, and visual inspection system.
 - **[TurtleBot3 AutoRace](https://github.com/seungmihong/turtlebot3-autorace)** · 2025–2026
@@ -20,7 +20,7 @@ I am interested in robotics, reinforcement learning, and autonomous systems, par
   sequencing, and Nav2-based tunnel navigation.
 - **AI-Edge Autonomous Driving Challenge** · 2026
   - Autonomous driving in simulation and real-world environments.
-- **Google × Ajou AI Convergence Capstone Design** · 2026
+- **[Google × Ajou AI Convergence Capstone Design](https://github.com/seungmihong/ELEJarvis)** · 2026
   - Web development and system integration.
 - **IROC AI Mission Racing** · 2023
   - AI mission racing at the International Robot Olympiad.
