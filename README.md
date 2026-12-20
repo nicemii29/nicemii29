@@ -7,17 +7,18 @@ Software Engineering undergraduate at Ajou University. Interested in robotics, r
 - [**Highway RL Challenge**](https://github.com/seungmihong/highway-rl-challenge) · 2026
 
   Reinforcement learning for highway merging using a custom Numba simulator, full-action Double DQN, rollout policy iteration, and search expert iteration. Ranked 1st in merge-v0 with a mean return of 14.959, with zero collisions across 500 held-out evaluation seeds. The team placed 1st overall.
-- **[Paran Semester — Physical AI Robotics](https://github.com/seungmihong/paran-semester-physical-ai)** · 2026 (Fall)
+- [**KMU AI-Edge Challenge**](https://github.com/seungmihong/kmu-ai-edge-challenge) · 2026
 
-  Ajou University's student-designed semester project with Team ATOM. Developed the web operations interface and supported communication and AI-result integration for a Swerve AMR, semi-humanoid manipulator, and visual inspection system.
+  ViT-Small autonomous driving with eight autoregressive state tokens, joint steering and speed regression, ONNX inference and ROS2 integration. Real-vehicle track run: 104.94 s.
 - **[TurtleBot3 AutoRace](https://github.com/seungmihong/turtlebot3-autorace)** · 2025–2026
 
   ROS2-based autonomous driving for TurtleBot3,
   integrating camera calibration, lane following,
   LiDAR-based obstacle avoidance, automated mission
   sequencing, and Nav2-based tunnel navigation.
-- **AI-Edge Autonomous Driving Challenge** · 2026
-  - Autonomous driving in simulation and real-world environments.
+- **[Paran Semester — Physical AI Robotics](https://github.com/seungmihong/paran-semester-physical-ai)** · 2026 (Fall)
+
+  Ajou University's student-designed semester project with Team ATOM. Developed the web operations interface and supported communication and AI-result integration for a Swerve AMR, semi-humanoid manipulator, and visual inspection system.
 - **[Google × Ajou AI Convergence Capstone Design](https://github.com/seungmihong/ELEJarvis)** · 2026
   - Indoor multi-floor delivery robot: web interface, WebSocket communication, ROS2 backend integration and hardware testing.
 - **IROC AI Mission Racing** · 2023
